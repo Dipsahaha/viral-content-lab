@@ -1,6 +1,6 @@
 # ⚡ Viral Content Lab
 
-An AI-powered content creation studio and SaaS platform designed for modern creators to generate platform-optimized viral ideas, hooks, scripts, thumbnails, SEO descriptions, and short-form copy in seconds[cite: 8].
+An AI-powered content creation studio and SaaS platform designed for modern creators to generate platform-optimized viral ideas, hooks, scripts, thumbnails, SEO descriptions, and short-form copy in seconds.
 
 🔗 **Live Demo:** [https://vcl.free.nf/](https://vcl.free.nf/)
 
