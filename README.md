@@ -4,6 +4,8 @@ An AI-powered content creation studio and SaaS platform designed for modern crea
 
 🔗 **Live Demo:** [https://vcl.free.nf/](https://vcl.free.nf/)
 
+![Viral Content Lab home page](docs/screenshot.png)
+
 ---
 
 ## 🚀 Key Features
